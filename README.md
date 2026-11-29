@@ -1,132 +1,236 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Prateek%20Singh%20Chouhan&fontSize=50&fontAlignY=35&desc=Building%20sleek%20and%20effective%20digital%20experiences&descAlignY=55" width="100%" />
 
-  <!-- Profile Views Counter -->
-  <img src="https://komarev.com/ghpvc/?username=Prateeksingchn&color=9333EA&style=for-the-badge" alt="Profile Views" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:9333EA&height=210&section=header&text=Prateek%20Singh%20Chouhan&fontSize=52&fontAlignY=38&fontColor=FFFFFF&animation=fadeIn&desc=Full-Stack%20Developer%20%E2%80%A2%20Node.js%20%2B%20React%2FNext.js&descAlignY=56&descSize=19" width="100%"/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1200&color=A78BFA&center=true&vCenter=true&width=700&lines=Shipping+Bento%2C+a+multi-module+WFM+platform;Published+%40aurorastudio%2Fauroraui+on+npm+(200%2B+components);Backend-first%2C+full-stack+in+practice;Powered+by+agentic+dev+workflows+(Claude+Code)" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Prateeksingchn&color=A78BFA&style=for-the-badge&label=PROFILE+VIEWS" height="32"/>
+<img src="https://img.shields.io/badge/OPEN_TO_WORK-A78BFA?style=for-the-badge&logo=googlecalendar&logoColor=white" height="32"/>
+<img src="https://img.shields.io/badge/PUNE%2C_INDIA-302B63?style=for-the-badge&logo=googlemaps&logoColor=white" height="32"/>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/prateek-singh-chouhan-654486243/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="36"/>
+</a>&nbsp;
+<a href="mailto:prateeksinghchouhan007@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="36"/>
+</a>&nbsp;
+<a href="https://prateekdev.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-9333EA?style=for-the-badge&logo=googlechrome&logoColor=white" height="36"/>
+</a>&nbsp;
+<a href="https://leetcode.com/u/prateeeeek/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" height="36"/>
+</a>
+
 </div>
+
+<br/>
+
+```bash
+prateek@dev ~ % cat about.md
+
+  Full-stack developer at Coditas, based in Pune. Building Bento, a large
+  multi-module Workforce Management platform, end to end: backend APIs and
+  database architecture through to the React/Next.js frontend. On the side,
+  I publish Aurora UI, a 200+ component React library, and I lean on
+  AI-assisted agentic workflows (Claude Code) to move faster across large
+  codebases.
+```
+
+<br/>
+
+## 🧭 Right Now &nbsp;&nbsp;|&nbsp;&nbsp; ⚡ Quick Facts
+
+<table width="100%">
+<tr>
+<td width="56%" valign="top">
+
+- 🧱 Growing **full-stack ownership** on Bento's finance, employee & admin modules
+- 📦 Maintaining **Aurora UI**, tree-shakeable entry points, live docs site on Vercel
+- 💬 Building **Connect-u**, an anonymous real-time chat platform (NestJS + Next.js)
+- 🧠 Sharpening DSA and system design fundamentals
+
+</td>
+<td width="44%" valign="top">
+
+```yaml
+role:      Full-Stack Developer
+company:   Coditas Solutions LLP
+based_in:  Pune, India
+focus:     Node.js, NestJS, React
+shipping:  Bento (WFM Platform)
+side_proj: Aurora UI, Connect-u
+```
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🧰 Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,java,nodejs,nestjs,express,graphql&perline=6"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css&perline=6"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma,docker,aws&perline=6"/>
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,figma,postman,vscode&perline=6"/>
+</p>
+
+<br/>
+
+## 🛠️ What I've Shipped
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top">
+
+### 🕒 Timesheet Rebuild
+
+Rebuilt the company's internal Timesheet tool from scratch, initially as a GraphQL API, then migrated to REST for simpler integration.
+
+Added manager-approval workflows, role-based access control, and automated AWS SES email notifications.
+
+**Impact:** adopted company-wide, used daily by the entire organization.
+
+`NestJS` `GraphQL` `REST` `RBAC` `AWS SES`
+
+</td>
+<td width="33%" valign="top">
+
+### 🎨 Ad-Creative Pipeline
+
+Built an automated color-extraction pipeline using FFmpeg, sampling frames across full video duration with downscaling for speed.
+
+Layered on CIE2000 perceptual color comparison (sRGB → LAB) to auto-flag near-duplicate ad creatives.
+
+**Impact:** replaced manual review with a high-accuracy automated check at scale.
+
+`FFmpeg` `Color Science` `Node.js`
+
+</td>
+<td width="33%" valign="top">
+
+### 🏢 Workforce Platform
+
+Founding engineer on Bento's core database schema and architecture, from employee allocation to admin modules.
+
+Engineered a granular RBAC system with screen-level and action-level permissions.
+
+**Impact:** centralized operations for 13 org roles, replacing spreadsheet-driven workflows.
+
+`NestJS` `PostgreSQL` `React` `RBAC`
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 📂 Pinned Work
+
+<table width="100%">
+<tr>
+<td width="50%">
+<a href="https://github.com/Prateeksingchn/Aurora-UI-2.0">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Prateeksingchn&repo=Aurora-UI-2.0&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&icon_color=A78BFA" width="100%"/>
+</a>
+<p align="center"><b>Aurora UI</b> &nbsp;·&nbsp; <code>@aurorastudio/auroraui</code> &nbsp;·&nbsp; <a href="https://auroraui.vercel.app/">live docs ↗</a></p>
+</td>
+<td width="50%">
+<a href="https://github.com/Prateeksingchn/connectu-backend">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Prateeksingchn&repo=connectu-backend&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&icon_color=A78BFA" width="100%"/>
+</a>
+<p align="center"><b>Connect-u</b> &nbsp;·&nbsp; anonymous real-time chat &nbsp;·&nbsp; <a href="https://github.com/Prateeksingchn/connectu-backend">repo ↗</a></p>
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>⚠️ If a card above shows "repository not found," that repo is set to <b>private</b> on GitHub, pin cards can only read public repos. Flip it to public (or tell me if the name's different) and it'll render.</sub></p>
+
+<br/>
+
+## 🏆 Highlights
+
+<table width="100%">
+<tr align="center">
+<td width="25%">
+
+### 200+
+Components published on npm<br/>(`@aurorastudio/auroraui`)
+
+</td>
+<td width="25%">
+
+### 13
+Org roles secured by<br/>one RBAC system
+
+</td>
+<td width="25%">
+
+### Top 0.04%
+Naukri NCAT · Rank 178<br/>of 450,000+ participants
+
+</td>
+<td width="25%">
+
+### 1.5 yrs
+Shipping production<br/>systems at Coditas
+
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>🥇 Sheryians Coding School Competition, Top 10: 5th (Front-End), 7th (Back-End) against 350+ developers nationwide</sub></p>
+
+<br/>
+
+## 📊 GitHub Activity
+
+<table width="100%">
+<tr>
+<td width="50%">
+<img src="https://github-readme-stats.vercel.app/api?username=Prateeksingchn&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&count_private=true" width="100%"/>
+</td>
+<td width="50%">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Prateeksingchn&theme=radical&hide_border=true&background=0D1117&stroke=A78BFA&ring=A78BFA&fire=C084FC&currStreakLabel=A78BFA" width="100%"/>
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prateeksingchn&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" width="48%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Prateeksingchn&theme=react-dark&hide_border=true&bg_color=0D1117&color=A78BFA&line=A78BFA&point=C084FC" width="48%"/>
+</p>
+
+<br/>
+
+## 💡 Dev Quote of the Day
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" width="80%"/>
+</p>
+
+<br/>
+
+<!--
+🐍 Optional next step: a live, animating "snake" that eats your contribution
+graph, one of the more eye-catching GitHub profile effects right now. It
+needs a one-time setup since it's generated by a GitHub Action in your own
+account (not a static image link): create a repo named exactly
+`Prateeksingchn` (a "profile repo") if you don't already have one, add a
+workflow file that runs Platane/snk, and it commits an updated SVG daily.
+Say the word and I'll write that exact workflow file for you to drop in.
+-->
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=20&duration=3000&pause=1000&color=9333EA&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;UI%2FUX+Designer;Frontend+Specialist;Open+Source+Enthusiast" alt="Typing SVG" />
-  </a>
-</div>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Available_for_Work-4F46E5?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Available for Work" />
-  <img src="https://img.shields.io/badge/Based_in_Bhopal,_India-9333EA?style=for-the-badge&logo=googleearth&logoColor=white" alt="Location" />
-</div>
-
-## 👨‍💻 About Me
-
-> A full-stack developer, front-end specialist, and UI/UX designer in my final year of Computer Science. With over 50 projects in my portfolio, I focus on creating seamless, efficient, and user-centric digital experiences.
-
-## 🎯 Current Focus
-
-- 📚 Currently learning **Cloud Architecture** and **System Design**
-- 🔭 Working on **Aurora UI** - A Frontend React Component Library
-- 👯 Looking to collaborate on **Open Source Projects**
-- 🌱 Exploring **Web3** and **AI/ML**
-
-## 📫 Let's Connect
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/prateek-singh-chouhan-654486243/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="LinkedIn" />
-  </a>
-  <a href="mailto:email@prateeksinghchouhan007.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Gmail" />
-  </a>
-  <a href="https://www.instagram.com/__.prateeeeek.__/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Instagram" />
-  </a>
-  <a href="https://twitter.com/your-twitter-handle" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Twitter" />
-  </a>
-  <a href="https://leetcode.com/u/prateeeeek/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LeetCode&logo=leetcode&label=&color=FFA116&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="LeetCode" />
-  </a>
-</p>
-
-## 🛠️ Tech Stack
-
-### Languages
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-</p>
-
-### Frontend Development
-<p>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass" />
-</p>
-
-### Backend & Database
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Strapi-2F2E8B?style=for-the-badge&logo=strapi&logoColor=white" alt="Strapi" />
-</p>
-
-### Cloud & DevOps
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-</p>
-
-### Testing & Development Tools
-<p>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
-</p>
-
-### Design & Collaboration
-<p>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer" />
-  <img src="https://img.shields.io/badge/Adobe_Express-FF3366?style=for-the-badge&logo=adobecreativecloud&logoColor=white" alt="Adobe Express" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
-</p>
-
-### AI & ML Tools
-<p>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FF6F20?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face" />
-</p>
-
-## 📊 GitHub Stats
-
-<div align="center" style="display: flex; justify-content: center; gap: 20px;">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Prateeksingchn&theme=transparent&hide_border=true&stroke=9333EA&ring=9333EA&fire=FF3366&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=888888" width="45%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prateeksingchn&layout=compact&theme=transparent&hide_border=true&title_color=9333EA&text_color=FFFFFF" width="45%" />
-</div>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Prateeksingchn&theme=darkhub&no-frame=true&margin-w=15&column=7" width="100%" />
-</div>
-
-<div align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Prateeksingchn&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,100:0F0C29&height=120&section=footer"/>
 </div>
