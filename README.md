@@ -31,16 +31,9 @@
 
 <br/>
 
-```text
-prateek@dev ~ % cat about.md
+## 👋 About Me
 
-  Full-stack developer at Coditas, based in Pune. Building a large
-  multi-module Workforce Management platform, end to end: backend APIs and
-  database architecture through to the React/Next.js frontend. On the side,
-  I publish Aurora UI, a 200+ component React library, and I lean on
-  AI-assisted agentic workflows (Claude Code) to move faster across large
-  codebases.
-```
+Full-stack developer at **Coditas**, based in Pune. I build a large multi-module Workforce Management platform end to end, from backend APIs and database architecture through to the React/Next.js frontend. On the side, I publish **Aurora UI**, a 200+ component React library, and I lean on AI-assisted agentic workflows (Claude Code) to move faster across large codebases.
 
 <br/>
 
