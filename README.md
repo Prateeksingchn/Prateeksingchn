@@ -171,8 +171,6 @@ An anonymous real-time chat platform pairing users via a custom interest/hobby/t
 </tr>
 </table>
 
-<p align="center"><sub>Using hand-built cards here instead of the auto-generated pin widget, since it kept returning "repository not found" for Aurora-UI-2.0 even after confirming the repo opens fine, which points to the free pin-API instance itself, not your repo's settings.</sub></p>
-
 <br/>
 
 ## 🏆 Highlights
