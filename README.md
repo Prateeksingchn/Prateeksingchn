@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:9333EA&height=210&section=header&text=Prateek%20Singh%20Chouhan&fontSize=52&fontAlignY=38&fontColor=FFFFFF&animation=fadeIn&desc=Full-Stack%20Developer%20%E2%80%A2%20Node.js%20%2B%20React%2FNext.js&descAlignY=56&descSize=19" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1200&color=A78BFA&center=true&vCenter=true&width=700&lines=Shipping+Bento%2C+a+multi-module+WFM+platform;Published+%40aurorastudio%2Fauroraui+on+npm+(200%2B+components);Backend-first%2C+full-stack+in+practice;Powered+by+agentic+dev+workflows+(Claude+Code)" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=1200&color=A78BFA&center=true&vCenter=true&width=700&lines=Shipping+a+multi-module+Workforce+Management+platform;Published+%40aurorastudio%2Fauroraui+on+npm+(200%2B+components);Backend-first%2C+full-stack+in+practice;Powered+by+agentic+dev+workflows+(Claude+Code)" />
 </a>
 
 <br/><br/>
@@ -31,10 +31,10 @@
 
 <br/>
 
-```bash
+```text
 prateek@dev ~ % cat about.md
 
-  Full-stack developer at Coditas, based in Pune. Building Bento, a large
+  Full-stack developer at Coditas, based in Pune. Building a large
   multi-module Workforce Management platform, end to end: backend APIs and
   database architecture through to the React/Next.js frontend. On the side,
   I publish Aurora UI, a 200+ component React library, and I lean on
@@ -46,11 +46,11 @@ prateek@dev ~ % cat about.md
 
 ## 🧭 Right Now &nbsp;&nbsp;|&nbsp;&nbsp; ⚡ Quick Facts
 
-<table width="100%">
+<table width="100%" border="1" cellpadding="16" cellspacing="0">
 <tr>
 <td width="56%" valign="top">
 
-- 🧱 Growing **full-stack ownership** on Bento's finance, employee & admin modules
+- 🧱 Growing **full-stack ownership** on a large Workforce Management platform's finance, employee & admin modules
 - 📦 Maintaining **Aurora UI**, tree-shakeable entry points, live docs site on Vercel
 - 💬 Building **Connect-u**, an anonymous real-time chat platform (NestJS + Next.js)
 - 🧠 Sharpening DSA and system design fundamentals
@@ -63,7 +63,7 @@ role:      Full-Stack Developer
 company:   Coditas Solutions LLP
 based_in:  Pune, India
 focus:     Node.js, NestJS, React
-shipping:  Bento (WFM Platform)
+shipping:  Workforce Management Platform
 side_proj: Aurora UI, Connect-u
 ```
 
@@ -75,31 +75,47 @@ side_proj: Aurora UI, Connect-u
 
 ## 🧰 Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,java,nodejs,nestjs,express,graphql&perline=6"/>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css&perline=6"/>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma,docker,aws&perline=6"/>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,figma,postman,vscode&perline=6"/>
-</p>
+<table width="100%">
+<tr><td align="center">
+
+**Languages & Backend**
+<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,java,nodejs,nestjs,express,graphql&perline=8"/>
+
+<br/><br/>
+
+**Frontend**
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css&perline=8"/>
+
+<br/><br/>
+
+**Data & Infra**
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma,docker,aws&perline=8"/>
+
+<br/><br/>
+
+**Tools**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vercel,figma,postman,vscode&perline=8"/>
+
+</td></tr>
+</table>
 
 <br/>
 
 ## 🛠️ What I've Shipped
 
-<table width="100%">
+<table width="100%" border="1" cellpadding="16" cellspacing="0">
 <tr>
 <td width="33%" valign="top">
 
 ### 🕒 Timesheet Rebuild
 
-Rebuilt the company's internal Timesheet tool from scratch, initially as a GraphQL API, then migrated to REST for simpler integration.
-
-Added manager-approval workflows, role-based access control, and automated AWS SES email notifications.
-
-**Impact:** adopted company-wide, used daily by the entire organization.
+- **What:** rebuilt the company's internal Timesheet tool from scratch
+- **How:** initially a GraphQL API, migrated to REST for simpler integration; added manager-approval workflows, RBAC, and automated AWS SES email notifications
+- **Impact:** adopted company-wide, used daily by the entire organization
 
 `NestJS` `GraphQL` `REST` `RBAC` `AWS SES`
 
@@ -108,11 +124,9 @@ Added manager-approval workflows, role-based access control, and automated AWS S
 
 ### 🎨 Ad-Creative Pipeline
 
-Built an automated color-extraction pipeline using FFmpeg, sampling frames across full video duration with downscaling for speed.
-
-Layered on CIE2000 perceptual color comparison (sRGB → LAB) to auto-flag near-duplicate ad creatives.
-
-**Impact:** replaced manual review with a high-accuracy automated check at scale.
+- **What:** automated color-extraction pipeline for ad creatives
+- **How:** FFmpeg sampling across full video duration with frame downscaling, CIE2000 perceptual comparison (sRGB → LAB) to flag near-duplicates
+- **Impact:** replaced manual review with a high-accuracy automated check at scale
 
 `FFmpeg` `Color Science` `Node.js`
 
@@ -121,11 +135,9 @@ Layered on CIE2000 perceptual color comparison (sRGB → LAB) to auto-flag near-
 
 ### 🏢 Workforce Platform
 
-Founding engineer on Bento's core database schema and architecture, from employee allocation to admin modules.
-
-Engineered a granular RBAC system with screen-level and action-level permissions.
-
-**Impact:** centralized operations for 13 org roles, replacing spreadsheet-driven workflows.
+- **What:** founding engineer on a large multi-module Workforce Management platform
+- **How:** owned the core database schema and architecture, then a granular RBAC system with screen-level and action-level permissions
+- **Impact:** centralized operations for 13 org roles, replacing spreadsheet-driven workflows
 
 `NestJS` `PostgreSQL` `React` `RBAC`
 
@@ -137,53 +149,73 @@ Engineered a granular RBAC system with screen-level and action-level permissions
 
 ## 📂 Pinned Work
 
-<table width="100%">
+<table width="100%" border="1" cellpadding="16" cellspacing="0">
 <tr>
-<td width="50%">
-<a href="https://github.com/Prateeksingchn/Aurora-UI-2.0">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Prateeksingchn&repo=Aurora-UI-2.0&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&icon_color=A78BFA" width="100%"/>
-</a>
-<p align="center"><b>Aurora UI</b> &nbsp;·&nbsp; <code>@aurorastudio/auroraui</code> &nbsp;·&nbsp; <a href="https://auroraui.vercel.app/">live docs ↗</a></p>
+<td width="50%" valign="top">
+
+### 🎨 Aurora UI
+<a href="https://github.com/Prateeksingchn/Aurora-UI-2.0">github.com/Prateeksingchn/Aurora-UI-2.0</a>
+
+A 200+ component React library published as `@aurorastudio/auroraui`, with three tree-shakeable entry points and a live Next.js/Vercel docs site.
+
+`React` `TypeScript` `Tailwind CSS` `Framer Motion` `Three.js`
+
+**[→ Live docs](https://auroraui.vercel.app/)**
+
 </td>
-<td width="50%">
-<a href="https://github.com/Prateeksingchn/connectu-backend">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Prateeksingchn&repo=connectu-backend&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&icon_color=A78BFA" width="100%"/>
-</a>
-<p align="center"><b>Connect-u</b> &nbsp;·&nbsp; anonymous real-time chat &nbsp;·&nbsp; <a href="https://github.com/Prateeksingchn/connectu-backend">repo ↗</a></p>
+<td width="50%" valign="top">
+
+### 💬 Connect-u
+<a href="https://github.com/Prateeksingchn/connectu-backend">github.com/Prateeksingchn/connectu-backend</a>
+
+An anonymous real-time chat platform pairing users via a custom interest/hobby/tech-stack scoring algorithm, with a room-based WebSocket system.
+
+`NestJS` `PostgreSQL` `Redis` `Socket.IO` `JWT`
+
+**[→ View repo](https://github.com/Prateeksingchn/connectu-backend)**
+
 </td>
 </tr>
 </table>
 
-<p align="center"><sub>⚠️ If a card above shows "repository not found," that repo is set to <b>private</b> on GitHub, pin cards can only read public repos. Flip it to public (or tell me if the name's different) and it'll render.</sub></p>
+<p align="center"><sub>Using hand-built cards here instead of the auto-generated pin widget, since it kept returning "repository not found" for Aurora-UI-2.0 even after confirming the repo opens fine, which points to the free pin-API instance itself, not your repo's settings.</sub></p>
 
 <br/>
 
 ## 🏆 Highlights
 
-<table width="100%">
+<table width="100%" border="1" cellpadding="16" cellspacing="0">
 <tr align="center">
 <td width="25%">
 
 ### 200+
-Components published on npm<br/>(`@aurorastudio/auroraui`)
+**Components shipped on npm**
+<br/>
+Published as `@aurorastudio/auroraui`, a real public package with tree-shakeable entry points and a live docs site, not just a portfolio demo.
 
 </td>
 <td width="25%">
 
 ### 13
-Org roles secured by<br/>one RBAC system
+**Org roles under one RBAC system**
+<br/>
+Designed and built a granular, screen-level and action-level permission system, replacing spreadsheet-driven access control.
 
 </td>
 <td width="25%">
 
 ### Top 0.04%
-Naukri NCAT · Rank 178<br/>of 450,000+ participants
+**Naukri Campus NCAT, Rank 178**
+<br/>
+Placed in the top 0.04% of 450,000+ participants nationwide in a large-scale national coding assessment.
 
 </td>
 <td width="25%">
 
 ### 1.5 yrs
-Shipping production<br/>systems at Coditas
+**Shipping production systems**
+<br/>
+From backend APIs to full-stack feature delivery at Coditas, on a platform used company-wide.
 
 </td>
 </tr>
@@ -209,14 +241,6 @@ Shipping production<br/>systems at Coditas
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prateeksingchn&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" width="48%"/>
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Prateeksingchn&theme=react-dark&hide_border=true&bg_color=0D1117&color=A78BFA&line=A78BFA&point=C084FC" width="48%"/>
-</p>
-
-<br/>
-
-## 💡 Dev Quote of the Day
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" width="80%"/>
 </p>
 
 <br/>
